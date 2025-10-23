@@ -1,25 +1,60 @@
 <h1 align="center">Hi there, I'm Parag Verma 👋 </h1>
 <p align="center">
-  <a href="mailto:paragv1793@gmail.com">
+  <a href="mailto:paragv1793@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/paragv17/">
+  <a href="https://www.linkedin.com/in/paragv17/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />
   </a> 
-  <a href="https://github.com/ParagV17">
+  <a href="https://github.com/ParagV17" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white" />
   </a>
 </p>
 
-I am a backend Software developer with over 5+ years of experience working in software industry, with 2+ years as Ruby on Rails developer and 3+ years as Quality assurance engineer.
+Backend Software developer with over 5+ years of experience working in software industry, with 2+ years as Ruby on Rails developer and 3+ years as Quality assurance engineer.
+
 
 ## ⚙️Technical Skills
-- <b>Languages</b>: Ruby, Python, SQL, JavaScript, HTML, CSS
-- <b>Frameworks</b>: Rails, Django
-- <b>Databases</b>: MySQL, Redis
-- <b>DevOps</b>: AWS EC2, S3, RDS, Jenkins
-- <b>Tools</b>: Postman, Git, GitHub, Bitbucket, Jira, Confluence
-- <b>OS</b>: Windows, Linux
+- <b>Languages</b>: 
+  <span>
+    <img src="https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" />
+  </span>
+- <b>Frameworks</b>:
+  <span>
+    <img src="https://img.shields.io/badge/Ruby_on_Rails-D30001?logo=rubyonrails&logoColor=white" />
+    <img src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white" />
+  </span>
+- <b>Databases</b>:
+  <span>
+    <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" />
+    <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" />
+  </span>
+- <b>DevOps</b>:
+  <span>
+    <img src="https://img.shields.io/badge/AWS_EC2-FF9900?logo=amazon-aws&logoColor=white" />
+    <img src="https://img.shields.io/badge/AWS_S3-569A31?logo=amazon-s3&logoColor=white" />
+    <img src="https://img.shields.io/badge/AWS_RDS-527FFF?logo=amazon-rds&logoColor=white" />
+    <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white" />
+  </span>
+- <b>Tools</b>:
+  <span>
+    <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white" />
+    <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=white" />
+    <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white" />
+    <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white" />
+  </span>
+- <b>OS</b>:
+  <span>
+    <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" />
+    <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" />
+  </span>
 
 
 ## 💼 Work Experience 
@@ -53,28 +88,28 @@ I am a backend Software developer with over 5+ years of experience working in so
 ## 💻 Projects 
 
 ### Cashfree Integration<br>
-*Rails, MySQL, HTML, CSS, JS, AngularJS* <br>
 - Integrated Cashfree’s Payment gateway for customer payments, Payouts for partner settlements, SecureID for bank account validation
-- Backend implementations
-  1. Designed normalized relational database schema
-  2. REST APIs for transactions processing
-  3. Webhooks and background workflows with Sidekiq for real-time transaction updates
-  4. Download financial reports in CSV
+- Backend implementation
+  1. Tech stack: Rails, MySQL, HTML, CSS, JS, AngularJS 
+  2. Designed normalized relational database schema
+  3. REST APIs for transactions processing
+  4. Webhooks and background workflows with Sidekiq for real-time transaction updates
+  5. Download financial reports in CSV
 
 ### CRM & Analytics Dashboard<br>
-*Rails, MySQL, Redis, HTML, CSS, JS, Angular JS* <br>
 - Developed a full-stack CRM to manage bookings, streamline operational workflows, reducing manual overhead
 - Developed an analytics dashboard to visualize service-wise metrics, improving visibility into operational trends
-- Backend implementations
-  1. Solution to modify service-level configs in real-time, avoiding inessential code deployments
-  2. Secure system using Google OAuth for login and Role based access control for granular admin permissions
+- Backend implementation
+  1. Tech stack: Rails, MySQL, Redis, HTML, CSS, JS, Angular JS
+  2. Solution to modify service-level configs in real-time, avoiding inessential code deployments
+  3. Secure system using Google OAuth for login and Role based access control for granular admin permissions
 
 ### E-commerce REST API<br>
-*Django, DRF, MySQL, JWT* <br>
 - Built a backend-only e-commerce platform using Django REST framework
 - Support features like product catalog, cart, secure checkout and order management
-- Backend implementations
-  1. JWT authentication and Role based access control
-  2. RESTful APIs and Normalized relational database schema
+- Backend implementation
+  1. Tech. stack: Django, DRF, MySQL, JWT
+  2. JWT authentication and Role based access control
+  3. RESTful APIs and Normalized relational database schema
 
 
